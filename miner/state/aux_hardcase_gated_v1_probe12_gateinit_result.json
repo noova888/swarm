@@ -1,0 +1,14 @@
+{
+  "label": "variant",
+  "overall": 0.545302,
+  "per_env": {
+    "city": 0.238155,
+    "forest": 0.01,
+    "mountain": 0.933176,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.2575
+  },
+  "seed_count": 12,
+  "source": "miner/state/variant_summary.json"
+}

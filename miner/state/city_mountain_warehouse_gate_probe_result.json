@@ -1,0 +1,14 @@
+{
+  "label": "city_mountain_warehouse_gate_probe",
+  "overall": 0.618866,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.01,
+    "mountain": 0.933176,
+    "open": 0.919707,
+    "village": 0.917693,
+    "warehouse": 0.01
+  },
+  "seed_count": 8,
+  "source": "miner/state/city_mountain_warehouse_gate_probe_summary.json"
+}

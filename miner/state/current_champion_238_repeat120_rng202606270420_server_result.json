@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_repeat120_rng202606270420_server",
+  "overall": 0.843392,
+  "per_env": {
+    "city": 0.986033,
+    "forest": 0.726352,
+    "mountain": 0.915992,
+    "open": 0.937191,
+    "village": 0.496333,
+    "warehouse": 0.998452
+  },
+  "seed_count": 120,
+  "source": "miner/state/current_champion_238_repeat120_rng202606270420_server_summary.json"
+}

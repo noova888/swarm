@@ -1,0 +1,14 @@
+{
+  "label": "city_ft_gate_v2_h3b_critical6",
+  "overall": 0.31213,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.91307,
+    "warehouse": 0.01
+  },
+  "seed_count": 6,
+  "source": "miner/state/city_ft_gate_v2_h3b_critical6_summary.json"
+}

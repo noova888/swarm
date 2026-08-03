@@ -1,0 +1,14 @@
+{
+  "label": "champ_city_mountain_random_validation",
+  "overall": 0.428519,
+  "per_env": {
+    "city": 0.708132,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 11,
+  "source": "miner/state/champ_city_mountain_random_validation_summary.json"
+}

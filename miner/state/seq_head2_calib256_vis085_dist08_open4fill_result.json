@@ -1,0 +1,14 @@
+{
+  "label": "seq_head2_calib256_vis085_dist08_open4fill",
+  "overall": 0.848326,
+  "per_env": {
+    "city": 0.997642,
+    "forest": 1.0,
+    "mountain": 0.920735,
+    "open": 0.24628,
+    "village": 0.925298,
+    "warehouse": 1.0
+  },
+  "seed_count": 9,
+  "source": "miner/state/seq_head2_calib256_vis085_dist08_open4fill_summary.json"
+}

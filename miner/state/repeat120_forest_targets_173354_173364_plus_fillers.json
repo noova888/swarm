@@ -1,0 +1,21 @@
+{
+  "type1_city": [
+    173323
+  ],
+  "type2_open": [
+    173325
+  ],
+  "type3_mountain": [
+    173335
+  ],
+  "type4_village": [
+    173319
+  ],
+  "type5_warehouse": [
+    173317
+  ],
+  "type6_forest": [
+    173354,
+    173364
+  ]
+}

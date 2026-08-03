@@ -1,0 +1,14 @@
+{
+  "label": "city_mountain_ft_gate_v1_rerun",
+  "overall": 0.501269,
+  "per_env": {
+    "city": 0.728833,
+    "forest": 0.38125,
+    "mountain": 0.467997,
+    "open": 0.596495,
+    "village": 0.575537,
+    "warehouse": 0.2575
+  },
+  "seed_count": 48,
+  "source": "miner/state/city_mountain_ft_gate_v1_rerun_summary.json"
+}

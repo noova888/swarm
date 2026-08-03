@@ -1,0 +1,14 @@
+{
+  "label": "seq_cpu64_mix_recur",
+  "overall": 0.459037,
+  "per_env": {
+    "city": 0.615133,
+    "forest": 0.38125,
+    "mountain": 0.352517,
+    "open": 0.595397,
+    "village": 0.552426,
+    "warehouse": 0.2575
+  },
+  "seed_count": 48,
+  "source": "miner/state/seq_cpu64_mix_recur_summary.json"
+}

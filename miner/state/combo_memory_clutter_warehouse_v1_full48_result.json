@@ -1,0 +1,14 @@
+{
+  "label": "combo_memory_clutter_warehouse_v1_full48",
+  "overall": 0.536341,
+  "per_env": {
+    "city": 0.728833,
+    "forest": 0.38125,
+    "mountain": 0.467997,
+    "open": 0.596582,
+    "village": 0.575537,
+    "warehouse": 0.467848
+  },
+  "seed_count": 48,
+  "source": "miner/state/combo_memory_clutter_warehouse_v1_full48_summary.json"
+}

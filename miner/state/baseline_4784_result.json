@@ -1,0 +1,14 @@
+{
+  "label": "baseline_4784",
+  "overall": 0.4784,
+  "per_env": {
+    "city": 0.615,
+    "open": 0.595,
+    "mountain": 0.469,
+    "village": 0.553,
+    "warehouse": 0.258,
+    "forest": 0.381
+  },
+  "seed_count": 48,
+  "source": "miner/state/results.csv:2"
+}

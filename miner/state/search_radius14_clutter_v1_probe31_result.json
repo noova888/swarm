@@ -1,0 +1,14 @@
+{
+  "label": "search_radius14_clutter_v1_probe31",
+  "overall": 0.548045,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.406,
+    "mountain": 0.9265,
+    "open": 0.934011,
+    "village": 0.710693,
+    "warehouse": 0.301065
+  },
+  "seed_count": 31,
+  "source": "miner/state/search_radius14_clutter_v1_probe31_summary.json"
+}

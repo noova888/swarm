@@ -1,0 +1,14 @@
+{
+  "label": "landing_anchor_hold_dyn_v1_critical6",
+  "overall": 0.6314,
+  "per_env": {
+    "city": 0.921946,
+    "forest": 0.01,
+    "mountain": 0.933176,
+    "open": 0.01,
+    "village": 0.913276,
+    "warehouse": 1.0
+  },
+  "seed_count": 6,
+  "source": "miner/state/landing_anchor_hold_dyn_v1_critical6_summary.json"
+}

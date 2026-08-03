@@ -1,0 +1,24 @@
+[
+  {
+    "best_dist": 13.501,
+    "best_hdist": 11.265,
+    "best_step": 243,
+    "best_t": 4.86,
+    "collision": false,
+    "final_alt_delta": 7.442,
+    "final_hdist": 11.265,
+    "is_find_P": false,
+    "mode": "search",
+    "platform_err": 4.519,
+    "platform_herr": 3.277,
+    "score": 0.0,
+    "see_P": false,
+    "seed": 171320,
+    "step": 243,
+    "success": false,
+    "t": 4.86,
+    "timeout_wall": true,
+    "track_score": 0,
+    "type": 1
+  }
+]

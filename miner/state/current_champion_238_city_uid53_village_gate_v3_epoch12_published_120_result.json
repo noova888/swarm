@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_city_uid53_village_gate_v3_epoch12_published_120",
+  "overall": 0.0,
+  "per_env": {
+    "city": 0.0,
+    "forest": 0.0,
+    "mountain": 0.0,
+    "open": 0.0,
+    "village": 0.0,
+    "warehouse": 0.0
+  },
+  "seed_count": 120,
+  "source": "miner/state/current_champion_238_city_uid53_village_gate_v3_epoch12_published_120_summary.json"
+}

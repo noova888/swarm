@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_combo_city_open_pt_v2_probe",
+  "overall": 0.948744,
+  "per_env": {
+    "city": 0.975326,
+    "forest": 0.954255,
+    "mountain": 0.92344,
+    "open": 0.926984,
+    "village": 0.912457,
+    "warehouse": 1.0
+  },
+  "seed_count": 11,
+  "source": "miner/state/current_champion_238_combo_city_open_pt_v2_probe_summary.json"
+}

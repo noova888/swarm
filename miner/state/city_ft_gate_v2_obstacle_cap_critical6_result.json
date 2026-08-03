@@ -1,0 +1,14 @@
+{
+  "label": "city_ft_gate_v2_obstacle_cap_critical6",
+  "overall": 0.464267,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 6,
+  "source": "miner/state/city_ft_gate_v2_obstacle_cap_critical6_summary.json"
+}

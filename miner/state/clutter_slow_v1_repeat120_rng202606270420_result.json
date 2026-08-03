@@ -1,0 +1,14 @@
+{
+  "label": "clutter_slow_v1_repeat120_rng202606270420",
+  "overall": 0.536093,
+  "per_env": {
+    "city": 0.524228,
+    "forest": 0.59976,
+    "mountain": 0.414965,
+    "open": 0.761901,
+    "village": 0.412771,
+    "warehouse": 0.502933
+  },
+  "seed_count": 120,
+  "source": "miner/state/clutter_slow_v1_repeat120_rng202606270420_summary.json"
+}

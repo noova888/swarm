@@ -1,0 +1,14 @@
+{
+  "label": "blind_soft_land_early_critical6",
+  "overall": 0.312164,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 6,
+  "source": "miner/state/blind_soft_land_early_critical6_summary.json"
+}

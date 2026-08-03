@@ -1,0 +1,14 @@
+{
+  "label": "forest_zneg_slow_v1_repeat14_failures_rng202606270420",
+  "overall": 0.19293,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.144942,
+    "mountain": 0.01,
+    "open": 0.972638,
+    "village": 0.01,
+    "warehouse": 0.01
+  },
+  "seed_count": 14,
+  "source": "miner/state/forest_zneg_slow_v1_repeat14_failures_rng202606270420_summary.json"
+}

@@ -1,0 +1,14 @@
+{
+  "label": "seq_cpu64_lowrisk16_crit6",
+  "overall": 0.308709,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.904726,
+    "village": 0.907526,
+    "warehouse": 0.01
+  },
+  "seed_count": 6,
+  "source": "miner/state/seq_cpu64_lowrisk16_crit6_summary.json"
+}

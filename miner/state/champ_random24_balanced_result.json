@@ -1,0 +1,14 @@
+{
+  "label": "champ_random24_balanced",
+  "overall": 0.511428,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.70581,
+    "mountain": 0.716782,
+    "open": 0.426289,
+    "village": 0.482184,
+    "warehouse": 0.7275
+  },
+  "seed_count": 24,
+  "source": "miner/state/champ_random24_balanced_summary.json"
+}

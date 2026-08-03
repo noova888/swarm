@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_route_city_pt_official_partial_failures_probe",
+  "overall": 0.464233,
+  "per_env": {
+    "city": 0.665385,
+    "forest": 0.482128,
+    "mountain": 0.46672,
+    "open": 0.475677,
+    "village": 0.190491,
+    "warehouse": 0.505
+  },
+  "seed_count": 18,
+  "source": "miner/state/current_champion_238_route_city_pt_official_partial_failures_probe_summary.json"
+}

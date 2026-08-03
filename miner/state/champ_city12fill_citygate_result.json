@@ -1,0 +1,14 @@
+{
+  "label": "champ_city12fill_citygate",
+  "overall": 0.388103,
+  "per_env": {
+    "city": 0.465638,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 17,
+  "source": "miner/state/champ_city12fill_citygate_summary.json"
+}

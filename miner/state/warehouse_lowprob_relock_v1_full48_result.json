@@ -1,0 +1,14 @@
+{
+  "label": "warehouse_lowprob_relock_v1_full48",
+  "overall": 0.538836,
+  "per_env": {
+    "city": 0.728833,
+    "forest": 0.38125,
+    "mountain": 0.467997,
+    "open": 0.596495,
+    "village": 0.575537,
+    "warehouse": 0.482905
+  },
+  "seed_count": 48,
+  "source": "miner/state/warehouse_lowprob_relock_v1_full48_summary.json"
+}

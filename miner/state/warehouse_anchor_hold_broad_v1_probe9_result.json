@@ -1,0 +1,14 @@
+{
+  "label": "warehouse_anchor_hold_broad_v1_probe9",
+  "overall": 0.515955,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.9265,
+    "open": 0.934011,
+    "village": 0.710693,
+    "warehouse": 0.504526
+  },
+  "seed_count": 9,
+  "source": "miner/state/warehouse_anchor_hold_broad_v1_probe9_summary.json"
+}

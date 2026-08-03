@@ -1,0 +1,14 @@
+{
+  "label": "long_open_ft_gate_v1_official_like_24",
+  "overall": 0.509425,
+  "per_env": {
+    "city": 0.652285,
+    "forest": 0.747081,
+    "mountain": 0.466498,
+    "open": 0.246027,
+    "village": 0.68716,
+    "warehouse": 0.2575
+  },
+  "seed_count": 24,
+  "source": "miner/state/long_open_ft_gate_v1_official_like_24_summary.json"
+}

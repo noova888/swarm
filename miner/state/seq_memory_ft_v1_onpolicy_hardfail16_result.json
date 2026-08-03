@@ -1,0 +1,14 @@
+{
+  "label": "seq_memory_ft_v1_onpolicy_hardfail16",
+  "overall": 0.358897,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.290396,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 16,
+  "source": "miner/state/seq_memory_ft_v1_onpolicy_hardfail16_summary.json"
+}

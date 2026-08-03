@@ -1,0 +1,49 @@
+iter,timestamp,cambio,overall,city,open,mountain,village,warehouse,forest,regresion
+0,2026-06-24T19:05:44Z,baseline-fork(champeon),0.4784,0.615,0.595,0.469,0.553,0.258,0.381,no
+2,2026-06-24T20:55:40Z,H2 search-dwell-400->200,0.4630,0.615,0.596,0.353,0.576,0.257,0.381,SI(mtn-forest coll)
+3,2026-06-24T21:34:42Z,H3 detect-enter-0.55->0.45,0.4672,0.614,0.596,0.402,0.552,0.258,0.381,no(no-op)
+3b,2026-06-24T22:08:21Z,H3b detect-0.35,0.4820,0.614,0.595,0.469,0.575,0.258,0.381,marginal+0.004
+4,2026-06-24T22:08:21Z,H4 lookahead-5.0(47),0.4712,0.615,0.596,0.402,0.576,0.257,0.381,~igual
+5,2026-06-26T04:40:00Z,city_mountain_ft_gate_v1,0.5013,0.729,0.596,0.468,0.576,0.258,0.381,no(+2 flips vs paired champ)
+6,2026-06-26T17:28:30Z,warehouse_anchor_hold_v1,0.5219,0.729,0.596,0.468,0.576,0.381,0.381,no(+warehouse562154; no seed regressions)
+7,2026-06-26T17:51:30Z,warehouse_anchor_hold_v1_official_like_24,0.5097,0.654,0.246,0.466,0.687,0.258,0.747,no(delta0 vs city_mountain official-like24)
+8,2026-06-26T18:05:00Z,landing_anchor_hold_dyn_v1_critical6,0.6314,0.922,0.010,0.933,0.913,1.000,0.010,SI(open562169 success->collision; reverted)
+9,2026-06-26T20:12:00Z,seq_head2_calib256_vis085_dist08_open4fill,0.8483,0.998,0.246,0.921,0.925,1.000,1.000,no flips; worse than base open4fill; discarded
+10,2026-06-26T23:38:30Z,warehouse_anchor_hold_v1_official_like_120_rng202606262215,0.4480,0.404,0.656,0.377,0.494,0.307,0.451,no comparison baseline; gates city4 mountain0 warehouse0
+11,2026-06-26T23:48:00Z,city_zpos_gate_v1_probe7,0.5985,0.010,0.934,0.927,0.711,1.000,0.010,no effect vs stable on common seeds; discarded
+12,2026-06-26T23:54:00Z,warehouse_anchor_hold_broad_v1_probe9,0.5160,0.010,0.934,0.927,0.711,0.505,0.010,no effect vs stable on common seeds; discarded
+13,2026-06-27T00:23:00Z,seq_visw4_tail16_192_train_only,,,,,,,,discarded val_pos_err_visible=1.032m best/1.114m final; no Docker eval
+14,2026-06-27T00:59:00Z,search_radius14_clutter_v1_probe31,0.5480,0.010,0.934,0.927,0.711,0.301,0.406,no effect vs stable on common seeds; discarded
+15,2026-06-27T01:59:33Z,aux_balanced_fallback_v1_probe12,0.5073,0.010,0.920,0.933,0.913,0.258,0.010,SI(city562141 success->timeout; aux detector discarded)
+16,2026-06-27T02:08:00Z,champion_official_like_120_city_gate_probe7,0.5985,0.010,0.934,0.927,0.711,1.000,0.010,no(delta0 vs stable/city_zpos probe7; city external failures are champion-base failures)
+17,2026-06-27T02:48:38+02:00,forest_slow_v1_probe6_prepared,,,,,,,,pending Docker after champion120/clutter_slow; narrow forest gate hits 2/120 and 0/48
+18,2026-06-27T03:03:00+02:00,hardcase_dataset_tooling_prepared,,,,,,,,no eval; gen_hardcase_dataset.py added for exact failing benchmark trajectories
+19,2026-06-27T03:33:00+02:00,champion_official_like_120_rng202606262215,0.4480,0.404,0.656,0.377,0.494,0.307,0.451,no(delta +0.000002 for stable; submit gate HOLD)
+20,2026-06-27T04:01:49+02:00,clutter_slow_v1_probe34_rng202606262215,0.6460,0.505,0.934,0.927,0.711,0.301,0.499,no(2 positive forest flips vs stable common seeds; total_delta +1.902728; escalated)
+21,2026-06-27T04:12:38+02:00,clutter_slow_v1_full48_gate_probe11,0.6511,0.923,0.920,0.933,0.913,0.208,0.010,no(delta0 seed-a-seed vs stable on 11 touched/sensitive full48 seeds; official-like120 launched)
+22,2026-06-27T04:20:00+02:00,forest_slow_v2_prepared,,,,,,,,pending Docker; narrow gate hits forest 171387/171396/171409 only and 0/48 fixed
+23,2026-06-27T05:36:56+02:00,clutter_slow_v1_official_like_120_rng202606262215,0.4638,0.404,0.656,0.377,0.494,0.307,0.546,no(PASS_NUMERIC_GATE; delta +0.015858 vs champion120; 2 forest flips; reproducibility pending)
+24,2026-06-27T06:51:19+02:00,champion_repeat120_rng202606270420,0.5355,0.524,0.760,0.415,0.413,0.503,0.598,baseline repeat for reproducibility
+25,2026-06-27T08:11:18+02:00,clutter_slow_v1_repeat120_rng202606270420,0.5361,0.524,0.762,0.415,0.413,0.503,0.600,no(HOLD; delta +0.000608 vs champion repeat; no flips; reproducibility failed)
+26,2026-06-27T08:30:23+02:00,hardcase_failures_only_sharded_generation,,,,,,,,no eval; replaced slow all-seed capture with 6 parallel failure-only shards (117 seeds total)
+27,2026-06-27T08:35:00+02:00,hardcase_approach_exact_env_dataset,,,,,,,,no eval; 27011 frames vis_rate 0.2308 from 117 failure seeds; on exact tasks with approach policy
+28,2026-06-27T09:20:00+02:00,detector_balanced_hardcase_gpu,,,,,,,,offline only; hardmix best val_pos_err 0.543m; hardcase-only best 0.306m; RunPod 4090 terminated
+29,2026-06-27T10:09:28+02:00,aux_hardcase_gated_v1_probe12,0.5453,0.238,0.920,0.933,0.913,0.258,0.010,no net improvement; delta0 vs stable common seeds; keeps stable flips but converts no hardcase failures; discarded
+30,2026-06-27T10:17:00+02:00,onpolicy_hardfail_dataset,,,,,,,,no eval; 8172 real-policy frames vis_rate 0.1233 from 12 warehouse/forest hard failures
+31,2026-06-27T10:31:00+02:00,detector_onpolicy_ft_gpu,,,,,,,,offline only; vis45 best val_pos_err 0.484m hash d348b082; vis30 best 0.491m hash ab5f0095; RunPod terminated
+32,2026-06-27T11:03:27+02:00,aux_onpolicy_vis45_gated_hardfail16,0.6417,0.923,0.920,0.933,0.913,0.010,0.151,no improvement; paired stable also 0.6417; delta0 seed-a-seed on 16 seeds; discarded
+33,2026-06-27T11:35:00+02:00,forest_zneg_slow_v1_repeat14_failures,0.1929,0.010,0.973,0.010,0.010,0.010,0.145,SI(no positive flips; forest173371 timing -0.0454; discarded)
+34,2026-06-27T14:04:19+02:00,seq_memory_ft_v1_onpolicy_hardfail16,0.3589,0.010,0.920,0.010,0.913,0.010,0.290,SI(+forest171387 but loses city562141 and mountain562181; monomodel discarded; dual launched)
+35,2026-06-27T14:42:34+02:00,seq_memory_dual_v2_onpolicy_hardfail16,0.6649,0.923,0.920,0.933,0.913,0.010,0.290,no(+forest171387 only; targeted hardfail signal)
+36,2026-06-27T15:24:09+02:00,seq_memory_dual_v2_full48,0.5219,0.729,0.597,0.468,0.576,0.381,0.381,no(delta +0.000014 vs stable; no flips; fails fixed improvement gate)
+37,2026-06-27T18:31:57+02:00,warehouse_lowprob_relock_v1_full48,0.5388,0.729,0.596,0.468,0.576,0.483,0.381,no(delta +0.016942 vs stable; warehouse562147 flip only; passes fixed gate)
+38,2026-06-27T18:31:57+02:00,warehouse_lowprob_relock_v1_official_like_120_rng202606262215,0.4480,0.404,0.656,0.377,0.494,0.307,0.451,no(delta 0.0000 vs stable official-like120; fails external submit gate)
+39,2026-06-27T20:15:00+02:00,combo_memory_clutter_warehouse_v1_probe22,0.8371,0.923,0.925,0.933,0.913,0.343,0.985,no(probe passed; external flips but later v1 official had open171390 negative flip)
+40,2026-06-27T20:52:00+02:00,combo_memory_clutter_warehouse_v1_full48,0.5363,0.729,0.597,0.468,0.576,0.468,0.381,no(delta +0.014447 vs stable; warehouse562147 flip)
+41,2026-06-27T22:13:00+02:00,combo_memory_clutter_warehouse_v1_official_like_120_rng202606262215,0.4647,0.453,0.611,0.377,0.494,0.307,0.546,SI(external +0.016697 but open171390 negative flip; v2 narrowed memory gate)
+42,2026-06-27T22:25:00+02:00,combo_memory_clutter_warehouse_v2_probe18,0.9086,0.961,0.917,0.933,0.913,0.742,0.985,no(removes open171390 regression; keeps city171335 forest171387/171396 warehouse562147)
+43,2026-06-27T23:08:00+02:00,combo_memory_clutter_warehouse_v2_full48,0.5363,0.729,0.596,0.468,0.576,0.468,0.381,no(delta +0.014433 vs stable and +0.057927 vs baseline champion; no negative flips)
+44,2026-06-28T00:40:00+02:00,combo_memory_clutter_warehouse_v2_official_like_120_rng202606262215,0.4721,0.453,0.656,0.377,0.494,0.307,0.546,no(delta +0.024111 vs stable; city171335 forest171387/171396 flips; no negative flips)
+45,2026-06-28T02:05:00+02:00,combo_memory_clutter_warehouse_v2_official_like_120_rng202606262215_repeat,0.4638,0.404,0.656,0.377,0.494,0.307,0.546,no(repeat delta +0.015861 vs stable; forest171387/171396 reproduce; no negative flips)
+46,2026-06-28T13:26:00+02:00,current_champion_238_far_city_pt_gate_v1_probe7,0.7834,0.915,0.918,0.932,0.925,1.000,0.010,no(vs current champion probe +0.150347 macro; city562188 flip; open171321 timing -0.0061)
+47,2026-06-28T13:58:00+02:00,current_champion_238_far_city_pt_gate_v1_full48,0.8757,0.989,0.938,0.697,0.773,0.988,0.870,no(vs current champion full48 +0.018815; city562188 flip only; no serious negative flips; official-like pending/not submittable yet)

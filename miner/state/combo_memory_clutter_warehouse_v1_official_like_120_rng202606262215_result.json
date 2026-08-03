@@ -1,0 +1,14 @@
+{
+  "label": "combo_memory_clutter_warehouse_v1_official_like_120_rng202606262215",
+  "overall": 0.464664,
+  "per_env": {
+    "city": 0.453112,
+    "forest": 0.546008,
+    "mountain": 0.376527,
+    "open": 0.611099,
+    "village": 0.49449,
+    "warehouse": 0.306751
+  },
+  "seed_count": 120,
+  "source": "miner/state/combo_memory_clutter_warehouse_v1_official_like_120_rng202606262215_summary.json"
+}

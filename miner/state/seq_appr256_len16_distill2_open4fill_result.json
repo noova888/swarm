@@ -1,0 +1,14 @@
+{
+  "label": "seq_appr256_len16_distill2_open4fill",
+  "overall": 0.848723,
+  "per_env": {
+    "city": 1.0,
+    "forest": 1.0,
+    "mountain": 0.920735,
+    "open": 0.246307,
+    "village": 0.925298,
+    "warehouse": 1.0
+  },
+  "seed_count": 9,
+  "source": "miner/state/seq_appr256_len16_distill2_open4fill_summary.json"
+}

@@ -1,0 +1,14 @@
+{
+  "label": "dual_open_champ_ft_nonopen",
+  "overall": 0.477022,
+  "per_env": {
+    "city": 0.729129,
+    "forest": 0.38125,
+    "mountain": 0.46805,
+    "open": 0.595847,
+    "village": 0.430358,
+    "warehouse": 0.2575
+  },
+  "seed_count": 48,
+  "source": "miner/state/dual_open_champ_ft_nonopen_summary.json"
+}

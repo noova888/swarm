@@ -1,0 +1,14 @@
+{
+  "label": "seq_memory_dual_v2_probe8",
+  "overall": 0.727173,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.664258,
+    "mountain": 0.933176,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.01
+  },
+  "seed_count": 8,
+  "source": "miner/state/seq_memory_dual_v2_probe8_summary.json"
+}

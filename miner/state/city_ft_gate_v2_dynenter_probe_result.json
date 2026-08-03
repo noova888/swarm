@@ -1,0 +1,14 @@
+{
+  "label": "city_ft_gate_v2_dynenter_probe",
+  "overall": 0.455191,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.85882,
+    "warehouse": 0.01
+  },
+  "seed_count": 8,
+  "source": "miner/state/city_ft_gate_v2_dynenter_probe_summary.json"
+}

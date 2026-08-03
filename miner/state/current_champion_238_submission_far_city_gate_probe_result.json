@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_submission_far_city_gate_probe",
+  "overall": 0.633029,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.931703,
+    "open": 0.921173,
+    "village": 0.925297,
+    "warehouse": 1.0
+  },
+  "seed_count": 7,
+  "source": "miner/state/current_champion_238_submission_far_city_gate_probe_summary.json"
+}

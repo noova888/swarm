@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_city_uid53_village_gate_v3_mono_lazy_gate_v3_hits_probe12",
+  "overall": 0.858202,
+  "per_env": {
+    "city": 0.971044,
+    "forest": 0.946879,
+    "mountain": 0.929728,
+    "open": 0.95,
+    "village": 0.45156,
+    "warehouse": 0.9
+  },
+  "seed_count": 12,
+  "source": "miner/state/current_champion_238_city_uid53_village_gate_v3_mono_lazy_gate_v3_hits_probe12_summary.json"
+}

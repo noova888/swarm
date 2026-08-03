@@ -1,0 +1,14 @@
+{
+  "label": "city_mountain_ft_mixdist3_crit8",
+  "overall": 0.3129,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.917693,
+    "warehouse": 0.01
+  },
+  "seed_count": 8,
+  "source": "miner/state/city_mountain_ft_mixdist3_crit8_summary.json"
+}

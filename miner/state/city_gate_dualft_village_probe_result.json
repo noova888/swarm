@@ -1,0 +1,14 @@
+{
+  "label": "city_gate_dualft_village_probe",
+  "overall": 0.403334,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.547677,
+    "warehouse": 0.01
+  },
+  "seed_count": 13,
+  "source": "miner/state/city_gate_dualft_village_probe_summary.json"
+}

@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_uid53_all_village_mono_probe18",
+  "overall": 0.862394,
+  "per_env": {
+    "city": 0.956565,
+    "forest": 0.946879,
+    "mountain": 0.929728,
+    "open": 0.95,
+    "village": 0.491192,
+    "warehouse": 0.9
+  },
+  "seed_count": 18,
+  "source": "miner/state/current_champion_238_uid53_all_village_mono_probe18_summary.json"
+}

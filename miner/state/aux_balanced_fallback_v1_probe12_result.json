@@ -1,0 +1,14 @@
+{
+  "label": "aux_balanced_fallback_v1_probe12",
+  "overall": 0.507276,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.933176,
+    "open": 0.919707,
+    "village": 0.913276,
+    "warehouse": 0.2575
+  },
+  "seed_count": 12,
+  "source": "miner/state/aux_balanced_fallback_v1_probe12_summary.json"
+}

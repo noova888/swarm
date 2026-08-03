@@ -1,0 +1,4 @@
+[submodule "subnet"]
+	path = subnet
+	url = https://github.com/swarm-subnet/swarm
+	ignore = dirty

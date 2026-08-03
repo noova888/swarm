@@ -1,0 +1,14 @@
+{
+  "label": "champion_official_like_120_city_gate_probe7",
+  "overall": 0.598492,
+  "per_env": {
+    "city": 0.01,
+    "forest": 0.01,
+    "mountain": 0.9265,
+    "open": 0.933759,
+    "village": 0.710693,
+    "warehouse": 1.0
+  },
+  "seed_count": 7,
+  "source": "miner/state/champion_official_like_120_city_gate_probe7_summary.json"
+}

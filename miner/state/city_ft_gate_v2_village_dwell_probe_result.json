@@ -1,0 +1,14 @@
+{
+  "label": "city_ft_gate_v2_village_dwell_probe",
+  "overall": 0.407978,
+  "per_env": {
+    "city": 0.922622,
+    "forest": 0.01,
+    "mountain": 0.01,
+    "open": 0.919707,
+    "village": 0.575537,
+    "warehouse": 0.01
+  },
+  "seed_count": 13,
+  "source": "miner/state/city_ft_gate_v2_village_dwell_probe_summary.json"
+}

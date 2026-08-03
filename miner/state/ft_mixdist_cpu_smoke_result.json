@@ -1,0 +1,14 @@
+{
+  "label": "ft_mixdist_cpu_smoke",
+  "overall": 0.463173,
+  "per_env": {
+    "city": 0.614385,
+    "forest": 0.38125,
+    "mountain": 0.467221,
+    "open": 0.483165,
+    "village": 0.575519,
+    "warehouse": 0.2575
+  },
+  "seed_count": 48,
+  "source": "miner/state/ft_mixdist_cpu_smoke_summary.json"
+}

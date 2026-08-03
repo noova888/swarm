@@ -1,0 +1,14 @@
+{
+  "label": "clutter_slow_v1_probe34_rng202606262215",
+  "overall": 0.645987,
+  "per_env": {
+    "city": 0.505,
+    "forest": 0.498866,
+    "mountain": 0.9265,
+    "open": 0.934011,
+    "village": 0.710693,
+    "warehouse": 0.300849
+  },
+  "seed_count": 34,
+  "source": "miner/state/clutter_slow_v1_probe34_rng202606262215_summary.json"
+}

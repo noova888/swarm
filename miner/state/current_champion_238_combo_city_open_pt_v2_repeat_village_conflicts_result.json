@@ -1,0 +1,14 @@
+{
+  "label": "current_champion_238_combo_city_open_pt_v2_repeat_village_conflicts",
+  "overall": 0.895688,
+  "per_env": {
+    "city": 0.9,
+    "forest": 1.0,
+    "mountain": 0.927963,
+    "open": 0.950251,
+    "village": 0.595915,
+    "warehouse": 1.0
+  },
+  "seed_count": 8,
+  "source": "miner/state/current_champion_238_combo_city_open_pt_v2_repeat_village_conflicts_summary.json"
+}

@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+*.log
+Submission/
+miner/logs/
+miner/state/best_agent/
+.env
+champion/*.pt
+champion/*.onnx
+miner_models_v2/
+subnet/Submission/
+miner/training/data/
+*_summary.json
+miner/ralph/_run_baseline.sh

@@ -1,0 +1,14 @@
+{
+  "label": "seq_head2_calib_smoke_openprobe",
+  "overall": 0.848652,
+  "per_env": {
+    "city": 0.999684,
+    "forest": 1.0,
+    "mountain": 0.920735,
+    "open": 0.246197,
+    "village": 0.925298,
+    "warehouse": 1.0
+  },
+  "seed_count": 9,
+  "source": "miner/state/seq_head2_calib_smoke_openprobe_summary.json"
+}
